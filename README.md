@@ -14,18 +14,13 @@ pip install -r requirements.txt
 
 ## Dataset
 
-Download the parking spot dataset and place it at the project root:
+Download `parking-spot-dataset.zip` from [Hugging Face](https://huggingface.co/datasets/marcosschlick/parking-spot-detector) and extract it at the project root:
 
 ```text
-parking-spot-dataset/
+dataset/
 ```
 
-Expected raw data layout:
-
-```text
-parking-spot-dataset/raw/images
-parking-spot-dataset/raw/annotations
-```
+The archive is already in YOLO format, so you can skip the preprocessing step below and go straight to training. Sample output videos are available in `parking-spot-result.zip` on the same page.
 
 ## Preprocess Data
 
