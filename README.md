@@ -15,7 +15,7 @@ pip install -r requirements.txt
 
 ## Dataset
 
-Download the HotWheels dataset and place it at the project root:
+Download `hotwheels-dataset.zip` from [Hugging Face](https://huggingface.co/datasets/marcosschlick/parking-spot-detector) and extract it at the project root:
 
 ```text
 hotwheels-dataset/
